@@ -1,0 +1,16 @@
+{
+  "name": "cloth-loop-lab",
+  "version": "1.0.0",
+  "description": "Close a lamp cable into a cloth",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@turf/bbox": "7.5.1",
+    "@turf/clone": "7.5.1",
+    "@turf/helpers": "7.5.1",
+    "@turf/invariant": "7.5.1"
+  }
+}
